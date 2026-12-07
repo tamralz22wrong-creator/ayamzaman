@@ -1,5 +1,7 @@
 # أيام زمان
 
+> **In English:** an Arabic-first (RTL) restaurant and cafe management system: cashier, tables, kitchen orders, menu, stock, reports, staff and settings. This repo is a single static `index.html` demo with sample data stored in the browser (localStorage); the Django + React package is the server version. Live demo: <https://tamralz22wrong-creator.github.io/ayamzaman/>
+
 نظام إدارة مطعم وكافيه بالعربي (RTL): كاشير، طاولات، طلبات المطبخ، منيو، مخزون، تقارير، موظفين وإعدادات.
 
 **تطوير: Tamer Abdelhamed Ali**
